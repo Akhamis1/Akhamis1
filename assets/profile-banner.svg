@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Ammar Mohamed Khamis — Information Systems, Software Engineering and Product Ownership">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset=".55" stop-color="#141A37"/><stop offset="1" stop-color="#082E38"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8B7CFF"/><stop offset=".55" stop-color="#59D9DF"/><stop offset="1" stop-color="#A5F3CE"/></linearGradient><radialGradient id="glow"><stop stop-color="#4A4CA0" stop-opacity=".6"/><stop offset="1" stop-color="#4A4CA0" stop-opacity="0"/></radialGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#A8B4E5" stroke-opacity=".075" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="330" rx="24" fill="url(#bg)"/><rect width="1200" height="330" rx="24" fill="url(#grid)"/><ellipse cx="950" cy="125" rx="390" ry="270" fill="url(#glow)"/>
+<path d="M75 64h55" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+<text x="75" y="104" fill="#8EEAE6" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4" font-weight="700">HELLO, I'M</text>
+<text x="73" y="169" fill="#F8FAFF" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="750" letter-spacing="-2">AMMAR KHAMIS</text>
+<text x="76" y="210" fill="#CDD5EF" font-family="Arial, Helvetica, sans-serif" font-size="22">Information Systems  /  Software Engineering</text>
+<rect x="74" y="236" width="392" height="45" rx="22.5" fill="#1C3150" stroke="#4CBACB" stroke-opacity=".6"/>
+<circle cx="98" cy="259" r="5" fill="#7FF4D2"/>
+<text x="116" y="265" fill="#E5F5FA" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">Aspiring Product Owner  ·  FinTech</text>
+<g transform="translate(880 77)"><rect x="12" y="2" width="215" height="177" rx="23" fill="none" stroke="#63D0D1" stroke-opacity=".4" stroke-width="2"/><rect x="0" y="21" width="215" height="177" rx="23" fill="#142745" stroke="#847FFA" stroke-opacity=".7" stroke-width="2"/><circle cx="37" cy="58" r="9" fill="#A99DFF"/><rect x="58" y="49" width="111" height="17" rx="8" fill="#3C547A"/><rect x="25" y="92" width="164" height="9" rx="4.5" fill="#32486B"/><rect x="25" y="110" width="114" height="9" rx="4.5" fill="#32486B"/><path d="M28 163l37-28 34 12 40-34 44 11" fill="none" stroke="#76E2DA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="183" cy="124" r="7" fill="#A99DFF"/></g>
+<circle cx="1115" cy="68" r="9" fill="#A99DFF" opacity=".7"/><circle cx="808" cy="250" r="6" fill="#77EDDB" opacity=".8"/>
+</svg>
