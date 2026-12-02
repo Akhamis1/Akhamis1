@@ -1,143 +1,177 @@
 <div align="center">
 
-![Ammar Khamis — Information Systems, Software Engineering, Aspiring Product Owner](./assets/profile-banner.svg)
+<img src="./assets/profile-banner.svg" width="100%" alt="Ammar Khamis — Product and Engineering portfolio banner"/>
 
-### Building at the intersection of people, products & technology.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3300&pause=1000&color=64DCCC&center=true&vCenter=true&width=900&lines=From+business+problems+to+digital+solutions;Information+Systems+%C3%97+Engineering+%C3%97+Product;Building+human-centered+experiences;Curious+mind.+Practical+solutions." alt="Animated introduction"/></a>
 
-**Information Systems Graduate** &nbsp;·&nbsp; **Software Engineering** &nbsp;·&nbsp; **Aspiring Product Owner**
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-khamis-/)
-[![Portfolio](https://img.shields.io/badge/AWN-Live_Project-23B5AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://charityawnapp-sudo.github.io/Awn/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-7167DC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ammar779@outlook.com)
+<a href="https://www.linkedin.com/in/ammar-khamis-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Akhamis1?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My_Projects-21293C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects"/></a>
+<a href="mailto:Ammar779@outlook.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-7B71DC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-📍 **Bahrain** &nbsp; • &nbsp; 💡 **Digital Products & FinTech** &nbsp; • &nbsp; 🤝 **Business × Technology**
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Akhamis1&label=PROFILE%20VIEWS&color=0f9c9d&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/badge/BASED_IN-BAHRAIN-182B49?style=flat-square" alt="Based in Bahrain"/>
+<img src="https://img.shields.io/badge/FOCUS-FINTECH_%26_DIGITAL_PRODUCTS-182B49?style=flat-square" alt="FinTech and digital products"/>
 
 </div>
 
 ---
 
-## ✦ A little about me
+## <img src="https://img.shields.io/badge/01-ABOUT_ME-53C9D5?style=flat-square&labelColor=172438" alt="01 About me"/>
 
-I'm **Ammar**, an **Information Systems graduate from the University of Bahrain** who enjoys turning real-world problems into thoughtful digital solutions.
+### Hey! I'm Ammar 👋
 
-My experience spans **software development**, **business systems implementation**, and **merchant-facing payment solutions**. I'm now building toward **Product Ownership and Business Analysis** — with a particular interest in understanding stakeholder needs, shaping user experiences, and turning requirements into work a development team can deliver.
+I'm a **B.Sc. Information Systems graduate from the University of Bahrain**, with experience across **software engineering, business systems, and payment solutions**. I enjoy understanding what people need and turning ideas into practical, well-designed digital products.
 
-> **My focus:** Understand the problem → clarify the requirements → design a better experience → collaborate to deliver value.
+My background includes building full-stack applications, implementing a CRM system, working with merchant-facing payment solutions, and documenting user journeys.
 
-## ✦ Featured projects
+I'm working toward **Product Ownership / Business Analysis**, developing skills in stakeholder communication, requirements gathering, user stories, prioritization, prototyping, and responsible AI-assisted product workflows.
+
+> **How I think:** Discover the problem → Understand the users → Define the requirements → Build together → Learn from feedback.
+
+<table>
+<tr><td><b>🎓 Education</b></td><td>B.Sc. Information Systems · University of Bahrain (2026)</td></tr>
+<tr><td><b>💻 Technical focus</b></td><td>Full-stack apps, APIs, databases, user journeys</td></tr>
+<tr><td><b>💼 Business exposure</b></td><td>FinTech merchant onboarding, CRM workflows and data migration</td></tr>
+<tr><td><b>🌱 Growing into</b></td><td>Product Ownership · Requirements Analysis · AI-assisted workflows</td></tr>
+</table>
+
+## <img src="https://img.shields.io/badge/02-FEATURED_WORK-53C9D5?style=flat-square&labelColor=172438" alt="02 Featured work"/>
+
+<div align="center">
+<h3>Product thinking, backed by real implementation.</h3>
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 [AWN — Giving, made easier](https://charityawnapp-sudo.github.io/Awn/)
+### 💬 Threadly
+**Community discussion platform**
 
-A Bahrain-focused donation and volunteering platform connecting charities, donors, and volunteers.
+A React-based space for communities, posts, comments, voting, and bookmarking, supported by an API.
 
-**What I worked on:** 40+ UI screens, user personas, use cases, ERD/DFDs, authentication and user roles.
+**Highlights:** User journeys · authenticated experiences · React UI · REST integration
 
-**Focus:** `Product Design` `User Journeys` `Supabase` `PostgreSQL`
+`React` `Vite` `REST API` `JWT`
+
+[**View code ↗**](https://github.com/Akhamis1/threadly-frontend) &nbsp;·&nbsp; [**Live application ↗**](https://threadly-bh.netlify.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 ClientFlow
+**Freelancer CRM application**
+
+Organize clients, projects, deadlines, statuses, and work progress in one application.
+
+**Highlights:** User stories · business workflows · access control · data relationships
+
+`Node.js` `Express` `MongoDB` `EJS`
+
+[**View code & documentation ↗**](https://github.com/Akhamis1/project-2-client-flow)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 AWN
+**Community donation & volunteering platform**
+
+A Bahrain-focused project to connect donors, volunteers, and charities.
+
+**Highlights:** 40+ UI screens · personas · use cases · ERD/DFD diagrams
+
+`FlutterFlow` `Supabase` `PostgreSQL`
 
 [**Explore live project ↗**](https://charityawnapp-sudo.github.io/Awn/)
 
 </td>
 <td width="50%" valign="top">
 
-### 📋 [ClientFlow — Freelancer CRM](https://github.com/Akhamis1/project-2-client-flow)
+### 🏎️ Car Memory Game
+**Interactive browser game**
 
-A centralized workspace for freelancers to manage clients, projects, deadlines and progress.
+Match cards with difficulty modes, score tracking, lives, and countdown challenges.
 
-**What it shows:** User stories, business workflows, access control, relational data and application documentation.
+**Highlights:** 10 documented user stories · interaction logic · feature requirements
 
-**Stack:** `Node.js` `Express` `MongoDB` `EJS`
+`JavaScript` `HTML` `CSS`
 
-[**View repository ↗**](https://github.com/Akhamis1/project-2-client-flow)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 [Threadly — Community platform](https://github.com/Akhamis1/threadly-frontend)
-
-A community experience for discovering interests, sharing posts and connecting through conversations.
-
-**What it shows:** React UI, APIs, authentication-based flows and interactive features.
-
-**Stack:** `React` `Vite` `REST APIs`
-
-[**Try live demo ↗**](https://threadly-bh.netlify.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏎️ [Car Memory Game](https://github.com/Akhamis1/Project-1---Memory-Game-Cars)
-
-An interactive matching game with multiple difficulty settings and clear play states.
-
-**What it shows:** User stories, feature planning and frontend logic.
-
-**Stack:** `JavaScript` `HTML` `CSS`
-
-[**View repository ↗**](https://github.com/Akhamis1/Project-1---Memory-Game-Cars)
+[**View code ↗**](https://github.com/Akhamis1/Project-1---Memory-Game-Cars)
 
 </td>
 </tr>
 </table>
 
-## ✦ My toolkit
-
-**Building & designing**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-242938?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-242938?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-242938?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-242938?style=flat-square&logo=css3&logoColor=1572B6)
-![Flutter](https://img.shields.io/badge/FlutterFlow-242938?style=flat-square&logo=flutter&logoColor=54C5F8)
-
-**Systems & data**
-
-![Node.js](https://img.shields.io/badge/Node.js-242938?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-242938?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-242938?style=flat-square&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242938?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-242938?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![Git](https://img.shields.io/badge/Git-242938?style=flat-square&logo=git&logoColor=F05032)
-
-**Business & product**
-
-`Zoho CRM` · `Data Migration` · `Process Documentation` · `User Personas` · `User Stories` · `System Diagrams`
-
-## ✦ Experience that shaped my perspective
-
-| Role | What I learned |
-| :-- | :-- |
-| **Software Engineering Intern** · General Assembly Middle East | Building software, collaborating on technical work, and solving engineering problems. |
-| **Market Acquisition** · Payment International Enterprise (PIE) | B2B outreach, merchant conversations, payment solutions, and onboarding in FinTech. |
-| **IT & Systems Intern** · Amazon Palace Decor Contracting | CRM implementation, improving workflows, migrating data, documenting processes, and supporting users. |
-
-## ✦ Currently exploring
+## <img src="https://img.shields.io/badge/03-TECH_STACK-53C9D5?style=flat-square&labelColor=172438" alt="03 Tech stack"/>
 
 <div align="center">
 
-![Learning](https://img.shields.io/badge/CURRENTLY_LEARNING-Product_Ownership-7366DB?style=for-the-badge)
-![Interest](https://img.shields.io/badge/FOCUS-FinTech_&_Digital_Products-159A9C?style=for-the-badge)
+**Languages & frontend**
 
-**Stakeholder Communication** · **Requirements Gathering** · **User Stories**  
-**Prototyping** · **Agile & Scrum** · **AI-assisted Product Workflows**
+<img src="https://skillicons.dev/icons?i=js,html,css,react&theme=dark" alt="JavaScript HTML CSS React"/>
+
+**Backend & databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase&theme=dark" alt="Node Express MongoDB PostgreSQL Supabase"/>
+
+**Collaboration & development**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
 
 </div>
 
----
+| Area | Skills & tools |
+| --- | --- |
+| **Product & systems** | User stories, use cases, personas, data flow diagrams, process documentation |
+| **Frontend** | React, JavaScript, HTML, CSS, FlutterFlow |
+| **Backend** | Node.js, Express, REST APIs, authentication concepts |
+| **Data** | PostgreSQL, MongoDB, Supabase, SQL |
+| **Business applications** | Zoho CRM, data migration, Microsoft Excel |
+| **Currently learning** | Stakeholder discovery, backlog prioritization, Agile/Scrum, prototyping, responsible AI workflows |
+
+## <img src="https://img.shields.io/badge/04-MY_JOURNEY-53C9D5?style=flat-square&labelColor=172438" alt="04 My journey"/>
+
+| Experience | Key contribution |
+| :--- | :--- |
+| **Software Engineering Intern** · General Assembly Middle East · 2026 | Developed practical experience with full-stack software development and collaborative engineering workflows. |
+| **Market Acquisition (Part-time)** · Payment International Enterprise (PIE) · 2026 | Worked with Bahrain merchants on payment solutions, B2B outreach, and merchant onboarding; reached the monthly acquisition target within 14 days. |
+| **IT & Systems Intern** · Amazon Palace Decor Contracting · 2026 | Implemented Zoho CRM, migrated and cleaned data, improved workflows, documented processes, and supported adoption. |
+
+## <img src="https://img.shields.io/badge/05-GITHUB_ACTIVITY-53C9D5?style=flat-square&labelColor=172438" alt="05 GitHub activity"/>
 
 <div align="center">
 
-### Have a product idea or want to connect?
+<img src="https://github-readme-stats.vercel.app/api?username=Akhamis1&show_icons=true&hide_border=true&bg_color=0D1425&title_color=72E1D1&text_color=D8E4F3&icon_color=9790FA&include_all_commits=true" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhamis1&layout=compact&hide_border=true&bg_color=0D1425&title_color=72E1D1&text_color=D8E4F3&langs_count=6" height="165" alt="Most used languages"/>
 
-I'm always interested in learning, collaborating, and building experiences that make people's lives easier.
+<img src="https://streak-stats.demolab.com?user=Akhamis1&theme=tokyonight&hide_border=true&background=0D1425&ring=64DCCC&fire=8D86F2&currStreakLabel=64DCCC" alt="GitHub contribution streak"/>
 
-[**Let's connect on LinkedIn ↗**](https://www.linkedin.com/in/ammar-khamis-/)
+</div>
 
-<sub>Designed with intention. Built with curiosity. Always learning.</sub>
+<sub>Activity widgets are generated by third-party services and may occasionally be unavailable.</sub>
+
+## <img src="https://img.shields.io/badge/06-WHAT'S_NEXT-53C9D5?style=flat-square&labelColor=172438" alt="06 What's next"/>
+
+<div align="center">
+
+### Technology is only useful when it solves the right problem.
+
+**Learning to bridge stakeholder needs and software delivery — one project at a time.**
+
+`Requirements Gathering` · `User Stories` · `Product Backlog` · `Prototyping` · `FinTech` · `AI Workflows`
+
+<br/>
+
+<a href="https://www.linkedin.com/in/ammar-khamis-/"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+
+**Thanks for stopping by! ✨**
+
+<sub>Designed with purpose · Built with curiosity · Always learning</sub>
 
 </div>
