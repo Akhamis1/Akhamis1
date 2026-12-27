@@ -26,7 +26,7 @@
 
 I'm a **B.Sc. Information Systems graduate from the University of Bahrain**, with experience across **software engineering, business systems, and payment solutions**. I enjoy understanding what people need and turning ideas into practical, well-designed digital products.
 
-My background includes building full-stack applications, implementing a CRM system, working with merchant-facing payment solutions, and documenting user journeys.
+My background includes building full-stack applications, including the collaborative SecureDeploy security platform, implementing a CRM system, working with merchant-facing payment solutions, and documenting user journeys.
 
 I'm working toward **Product Ownership / Business Analysis**, developing skills in stakeholder communication, requirements gathering, user stories, prioritization, prototyping, and responsible AI-assisted product workflows.
 
@@ -46,6 +46,22 @@ I'm working toward **Product Ownership / Business Analysis**, developing skills 
 </div>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🛡️ SecureDeploy — Featured project
+**AI-assisted application security scanning platform · Collaborative capstone**
+
+A full-stack application that helps developers discover code vulnerabilities, vulnerable dependencies, exposed secrets, and malware. It combines asynchronous multi-tool scans with severity-based findings, AI-assisted remediation, security scoring, administrative analytics, and downloadable PDF reports.
+
+**Highlights:** Full-stack architecture · Security-focused workflows · REST APIs · Background processing · AI integration · Team collaboration
+
+`React` `Django` `Python` `PostgreSQL` `Celery` `Redis` `Docker` `Gemini`
+
+[**Explore SecureDeploy ↗**](https://github.com/Akhamis1/SecureDeploy) &nbsp;·&nbsp; [**Project documentation ↗**](https://github.com/Akhamis1/SecureDeploy#readme)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -114,11 +130,11 @@ Match cards with difficulty modes, score tracking, lives, and countdown challeng
 
 **Languages & frontend**
 
-<img src="https://skillicons.dev/icons?i=js,html,css,react&theme=dark" alt="JavaScript HTML CSS React"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react&theme=dark" alt="Python JavaScript HTML CSS React"/>
 
 **Backend & databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase&theme=dark" alt="Node Express MongoDB PostgreSQL Supabase"/>
+<img src="https://skillicons.dev/icons?i=django,nodejs,express,mongodb,postgres,supabase,redis,docker&theme=dark" alt="Django Node Express MongoDB PostgreSQL Supabase Redis Docker"/>
 
 **Collaboration & development**
 
@@ -130,8 +146,9 @@ Match cards with difficulty modes, score tracking, lives, and countdown challeng
 | --- | --- |
 | **Product & systems** | User stories, use cases, personas, data flow diagrams, process documentation |
 | **Frontend** | React, JavaScript, HTML, CSS, FlutterFlow |
-| **Backend** | Node.js, Express, REST APIs, authentication concepts |
+| **Backend** | Python, Django, Django REST Framework, Node.js, Express, REST APIs, JWT |
 | **Data** | PostgreSQL, MongoDB, Supabase, SQL |
+| **Security & infrastructure** | Docker, Celery, Redis, application security scanning, AI-assisted remediation |
 | **Business applications** | Zoho CRM, data migration, Microsoft Excel |
 | **Currently learning** | Stakeholder discovery, backlog prioritization, Agile/Scrum, prototyping, responsible AI workflows |
 
@@ -168,7 +185,7 @@ Instead of unreliable externally generated statistics, here are direct links to 
 </tr>
 </table>
 
-**Technologies I work with:** `JavaScript` · `React` · `Node.js` · `Express` · `MongoDB` · `PostgreSQL`
+**Technologies I work with:** `Python` · `Django` · `JavaScript` · `React` · `Node.js` · `PostgreSQL` · `Docker`
 
 </div>
 
